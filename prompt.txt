@@ -1,0 +1,1 @@
+Build make.fun entry 1 for bounty u-markk-st-one-line-office-jokes-a51f2bcc (One-Line Office Jokes): write one line, an office joke, following the kit's RULES.txt (char limit, judge criteria) exactly. GitHub-backed entry: public repo sanushi69/u-markk-st-one-line-office-jokes-a51f2bcc.
